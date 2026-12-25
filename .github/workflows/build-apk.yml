@@ -1,0 +1,59 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build APK
+        run: gradle assembleDebug --no-daemon
+
+      - name: Rename APK
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/CheraghGhove-v1.0.0.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CheraghGhove-APK
+          path: dist/CheraghGhove-v1.0.0.apk
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: چراغ‌قوه v1.0.0
+          body: |
+            نسخه نصب‌پذیر اپلیکیشن **چراغ‌قوه** (اندروید ۸.۰ به بالا).
+
+            ### امکانات
+            - فلاش واقعی دوربین (LED) با تنظیم شدت نور روی اندروید ۱۳+
+            - حالت چشمک‌زن (Strobe) با کنترل سرعت (۱ تا ۱۵ هرتز)
+            - سیگنال اضطراری بین‌المللی **SOS** (کد مورس)
+            - نور تمام‌صفحه با رنگ‌های آماده + انتخابگر رنگ دلخواه (HSV) و تنظیم روشنایی
+            - تایمر خاموشی خودکار (۱، ۵، ۱۰ و ۳۰ دقیقه) و روشن نگه داشتن صفحه (Wake Lock)
+            - بازخورد لرزشی (Haptic) و صدای کلیک کلید
+          files: dist/CheraghGhove-v1.0.0.apk

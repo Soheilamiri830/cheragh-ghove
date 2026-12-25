@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">چراغ‌قوه</string>
+
+    <string name="mode_steady">ثابت</string>
+    <string name="mode_strobe">چشمک‌زن</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_screen">نور صفحه</string>
+
+    <string name="status_off">خاموش — برای روشن کردن لمس کنید</string>
+    <string name="status_on">چراغ‌قوه روشن است</string>
+    <string name="status_strobe_on">حالت چشمک‌زن فعال است</string>
+    <string name="status_sos_on">سیگنال اضطراری SOS فعال است</string>
+    <string name="status_screen_on">نور صفحه‌نمایش فعال است</string>
+
+    <string name="label_torch_strength">شدت نور فلاش</string>
+    <string name="label_strobe_speed">سرعت چشمک‌زن</string>
+    <string name="label_hz_value">%1$s هرتز</string>
+    <string name="label_sos_title">سیگنال اضطراری بین‌المللی (مورس)</string>
+    <string name="label_sos_pattern">• • •   — — —   • • •</string>
+
+    <string name="label_screen_color">رنگ نور صفحه‌نمایش</string>
+    <string name="label_screen_brightness">روشنایی صفحه</string>
+    <string name="action_custom_color">رنگ دلخواه</string>
+    <string name="action_open_screen_light">تمام‌صفحه کردن نور</string>
+    <string name="hint_tap_overlay">برای مخفی/نمایش کنترل‌ها صفحه را لمس کنید</string>
+    <string name="action_close_overlay">بستن</string>
+
+    <string name="title_custom_color">انتخاب رنگ دلخواه</string>
+    <string name="label_hue">رنگ (Hue)</string>
+    <string name="label_saturation">غلظت (Saturation)</string>
+    <string name="label_brightness">درخشش (Value)</string>
+    <string name="action_select">انتخاب</string>
+    <string name="action_cancel">انصراف</string>
+
+    <string name="label_timer_title">تایمر خاموشی خودکار</string>
+    <string name="timer_off">خاموش</string>
+    <string name="timer_1">۱ دقیقه</string>
+    <string name="timer_5">۵ دقیقه</string>
+    <string name="timer_10">۱۰ دقیقه</string>
+    <string name="timer_30">۳۰ دقیقه</string>
+    <string name="label_timer_ready">تایمر: %1$s دقیقه</string>
+    <string name="label_timer_countdown">خاموشی در %1$s</string>
+
+    <string name="label_settings_title">تنظیمات</string>
+    <string name="label_wake_lock">روشن نگه داشتن صفحه</string>
+    <string name="label_haptic">لرزش هنگام لمس</string>
+    <string name="label_sound">صدای کلیک کلید</string>
+
+    <string name="msg_no_flash">این دستگاه فلاش دوربین ندارد؛ از حالت نور صفحه استفاده کنید.</string>
+    <string name="msg_torch_error">امکان دسترسی به فلاش دوربین وجود ندارد.</string>
+    <string name="msg_timer_finished">زمان تایمر تمام شد؛ چراغ‌قوه خاموش شد.</string>
+
+    <string name="cd_power_button">کلید روشن و خاموش چراغ‌قوه</string>
+</resources>
